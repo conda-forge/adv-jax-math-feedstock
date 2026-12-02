@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.3"
+  version: "1.3.1"
 
 package:
   name: adv-jax-math
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/adv-jax-math/adv_jax_math-${{ version }}.tar.gz
-  sha256: fa89bd67ea949e7ec0e67051b3761b920c1f12ca5916856f14fc25de4a0e545c
+  sha256: db2258f62c3a3cfb2a7179e27146c812cb987e736d0024bdb7224409bcff3ff1
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
